@@ -1,0 +1,29 @@
+nav li{
+    text-decoration: none;
+    list-style: none;
+    display: inline;
+    margin-right: 25px;
+}
+nav li:hover{
+    background-color: aqua;
+}
+
+.center{
+    text-align: center;
+}
+
+section{
+    text-align: justify;
+}
+
+button{
+    margin-left: 5px;
+    border: 2px solid black;
+    border-radius: 5px;
+    background: blanchedalmond;
+    text-decoration: none;
+}
+
+button:hover{
+    background-color: aqua;
+}
